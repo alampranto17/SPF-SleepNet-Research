@@ -1,0 +1,113 @@
+set,kind,pair,value
+all,PCA explained variance,PC1,0.6236645900120968
+all,PCA explained variance,PC1+PC2,0.8600066525116261
+all,pooled Spearman,delta_intensity ~ sw_morphology,0.9330223404296524
+all,median within-participant Spearman (n=447),delta_intensity ~ sw_morphology,0.8533597675781495
+all,pooled Spearman,delta_intensity ~ spectral_dominance,0.6250491841820036
+all,median within-participant Spearman (n=447),delta_intensity ~ spectral_dominance,0.9136893647362099
+all,pooled Spearman,delta_intensity ~ n3_continuity,0.1833311971359527
+all,median within-participant Spearman (n=447),delta_intensity ~ n3_continuity,0.29235916447297877
+all,pooled Spearman,sw_morphology ~ spectral_dominance,0.53170385657898
+all,median within-participant Spearman (n=447),sw_morphology ~ spectral_dominance,0.7563214384557942
+all,pooled Spearman,sw_morphology ~ n3_continuity,0.2134011714589885
+all,median within-participant Spearman (n=447),sw_morphology ~ n3_continuity,0.3170942460741045
+all,pooled Spearman,spectral_dominance ~ n3_continuity,0.307476083516165
+all,median within-participant Spearman (n=447),spectral_dominance ~ n3_continuity,0.3391239013955375
+CAP,PCA explained variance,PC1,0.6653996697076302
+CAP,PCA explained variance,PC1+PC2,0.8892469549613065
+CAP,pooled Spearman,delta_intensity ~ sw_morphology,0.9189038693628553
+CAP,median within-participant Spearman (n=104),delta_intensity ~ sw_morphology,0.8658352113595696
+CAP,pooled Spearman,delta_intensity ~ spectral_dominance,0.7497624183404024
+CAP,median within-participant Spearman (n=104),delta_intensity ~ spectral_dominance,0.9037967512785927
+CAP,pooled Spearman,delta_intensity ~ n3_continuity,0.2390262941850108
+CAP,median within-participant Spearman (n=104),delta_intensity ~ n3_continuity,0.2802687608405879
+CAP,pooled Spearman,sw_morphology ~ spectral_dominance,0.6531830060128664
+CAP,median within-participant Spearman (n=104),sw_morphology ~ spectral_dominance,0.7683731310041726
+CAP,pooled Spearman,sw_morphology ~ n3_continuity,0.2859285752846461
+CAP,median within-participant Spearman (n=104),sw_morphology ~ n3_continuity,0.31716642408990636
+CAP,pooled Spearman,spectral_dominance ~ n3_continuity,0.3069920091067498
+CAP,median within-participant Spearman (n=104),spectral_dominance ~ n3_continuity,0.3305534108692305
+DOD-H,PCA explained variance,PC1,0.6868476337509939
+DOD-H,PCA explained variance,PC1+PC2,0.9094681942769629
+DOD-H,pooled Spearman,delta_intensity ~ sw_morphology,0.9021186741799411
+DOD-H,median within-participant Spearman (n=25),delta_intensity ~ sw_morphology,0.888930041716774
+DOD-H,pooled Spearman,delta_intensity ~ spectral_dominance,0.8344496042399641
+DOD-H,median within-participant Spearman (n=25),delta_intensity ~ spectral_dominance,0.9218892451578092
+DOD-H,pooled Spearman,delta_intensity ~ n3_continuity,0.24906114857297382
+DOD-H,median within-participant Spearman (n=25),delta_intensity ~ n3_continuity,0.3202066171795911
+DOD-H,pooled Spearman,sw_morphology ~ spectral_dominance,0.7255744955800121
+DOD-H,median within-participant Spearman (n=25),sw_morphology ~ spectral_dominance,0.7697331290816737
+DOD-H,pooled Spearman,sw_morphology ~ n3_continuity,0.2999172464091886
+DOD-H,median within-participant Spearman (n=25),sw_morphology ~ n3_continuity,0.35452505587331873
+DOD-H,pooled Spearman,spectral_dominance ~ n3_continuity,0.3324506215372521
+DOD-H,median within-participant Spearman (n=25),spectral_dominance ~ n3_continuity,0.3280199565460664
+DOD-O,PCA explained variance,PC1,0.6431631255466795
+DOD-O,PCA explained variance,PC1+PC2,0.8727490854915486
+DOD-O,pooled Spearman,delta_intensity ~ sw_morphology,0.921996981306396
+DOD-O,median within-participant Spearman (n=55),delta_intensity ~ sw_morphology,0.8745523471544302
+DOD-O,pooled Spearman,delta_intensity ~ spectral_dominance,0.7014196978695839
+DOD-O,median within-participant Spearman (n=55),delta_intensity ~ spectral_dominance,0.9136893647362099
+DOD-O,pooled Spearman,delta_intensity ~ n3_continuity,0.22257135841067133
+DOD-O,median within-participant Spearman (n=55),delta_intensity ~ n3_continuity,0.31186570246423634
+DOD-O,pooled Spearman,sw_morphology ~ spectral_dominance,0.5998863899564931
+DOD-O,median within-participant Spearman (n=55),sw_morphology ~ spectral_dominance,0.7862190454978032
+DOD-O,pooled Spearman,sw_morphology ~ n3_continuity,0.24839443410129555
+DOD-O,median within-participant Spearman (n=55),sw_morphology ~ n3_continuity,0.3300417271093538
+DOD-O,pooled Spearman,spectral_dominance ~ n3_continuity,0.34508641920580885
+DOD-O,median within-participant Spearman (n=55),spectral_dominance ~ n3_continuity,0.3778627825601234
+HMC,PCA explained variance,PC1,0.6361145716875642
+HMC,PCA explained variance,PC1+PC2,0.86630963005807
+HMC,pooled Spearman,delta_intensity ~ sw_morphology,0.9105227664090407
+HMC,median within-participant Spearman (n=147),delta_intensity ~ sw_morphology,0.8346449456724806
+HMC,pooled Spearman,delta_intensity ~ spectral_dominance,0.6933513408738822
+HMC,median within-participant Spearman (n=147),delta_intensity ~ spectral_dominance,0.9182207112403178
+HMC,pooled Spearman,delta_intensity ~ n3_continuity,0.21477931493763222
+HMC,median within-participant Spearman (n=147),delta_intensity ~ n3_continuity,0.27464479516211027
+HMC,pooled Spearman,sw_morphology ~ spectral_dominance,0.5705111745944744
+HMC,median within-participant Spearman (n=147),sw_morphology ~ spectral_dominance,0.7508265543391452
+HMC,pooled Spearman,sw_morphology ~ n3_continuity,0.24968578724707413
+HMC,median within-participant Spearman (n=147),sw_morphology ~ n3_continuity,0.2939303262063075
+HMC,pooled Spearman,spectral_dominance ~ n3_continuity,0.2731534798298186
+HMC,median within-participant Spearman (n=147),spectral_dominance ~ n3_continuity,0.3153706670523253
+ISRUC-I,PCA explained variance,PC1,0.6105230677310243
+ISRUC-I,PCA explained variance,PC1+PC2,0.8566851476891103
+ISRUC-I,pooled Spearman,delta_intensity ~ sw_morphology,0.9559052705724534
+ISRUC-I,median within-participant Spearman (n=98),delta_intensity ~ sw_morphology,0.8456648278367618
+ISRUC-I,pooled Spearman,delta_intensity ~ spectral_dominance,0.5432690622728226
+ISRUC-I,median within-participant Spearman (n=98),delta_intensity ~ spectral_dominance,0.9105621856377453
+ISRUC-I,pooled Spearman,delta_intensity ~ n3_continuity,0.157793686051777
+ISRUC-I,median within-participant Spearman (n=98),delta_intensity ~ n3_continuity,0.3030180815832955
+ISRUC-I,pooled Spearman,sw_morphology ~ spectral_dominance,0.466216710403779
+ISRUC-I,median within-participant Spearman (n=98),sw_morphology ~ spectral_dominance,0.7407068512908022
+ISRUC-I,pooled Spearman,sw_morphology ~ n3_continuity,0.1693884482863029
+ISRUC-I,median within-participant Spearman (n=98),sw_morphology ~ n3_continuity,0.32734078187526705
+ISRUC-I,pooled Spearman,spectral_dominance ~ n3_continuity,0.33544348480801617
+ISRUC-I,median within-participant Spearman (n=98),spectral_dominance ~ n3_continuity,0.3477795801355382
+ISRUC-II,PCA explained variance,PC1,0.5212369244858538
+ISRUC-II,PCA explained variance,PC1+PC2,0.8400506216938477
+ISRUC-II,pooled Spearman,delta_intensity ~ sw_morphology,0.9828046111749348
+ISRUC-II,median within-participant Spearman (n=8),delta_intensity ~ sw_morphology,0.8497700635723234
+ISRUC-II,pooled Spearman,delta_intensity ~ spectral_dominance,0.15788202726748982
+ISRUC-II,median within-participant Spearman (n=8),delta_intensity ~ spectral_dominance,0.8666560516507196
+ISRUC-II,pooled Spearman,delta_intensity ~ n3_continuity,0.0625293736956526
+ISRUC-II,median within-participant Spearman (n=8),delta_intensity ~ n3_continuity,0.32305827472710935
+ISRUC-II,pooled Spearman,sw_morphology ~ spectral_dominance,0.1183989748099111
+ISRUC-II,median within-participant Spearman (n=8),sw_morphology ~ spectral_dominance,0.6651905116219458
+ISRUC-II,pooled Spearman,sw_morphology ~ n3_continuity,0.06364851341974133
+ISRUC-II,median within-participant Spearman (n=8),sw_morphology ~ n3_continuity,0.309936120119244
+ISRUC-II,pooled Spearman,spectral_dominance ~ n3_continuity,0.40006194176848564
+ISRUC-II,median within-participant Spearman (n=8),spectral_dominance ~ n3_continuity,0.3731763411831144
+ISRUC-III,PCA explained variance,PC1,0.666833366285844
+ISRUC-III,PCA explained variance,PC1+PC2,0.883795307315233
+ISRUC-III,pooled Spearman,delta_intensity ~ sw_morphology,0.8145924028485906
+ISRUC-III,median within-participant Spearman (n=10),delta_intensity ~ sw_morphology,0.7800545519815474
+ISRUC-III,pooled Spearman,delta_intensity ~ spectral_dominance,0.8293966474506747
+ISRUC-III,median within-participant Spearman (n=10),delta_intensity ~ spectral_dominance,0.9013119842267439
+ISRUC-III,pooled Spearman,delta_intensity ~ n3_continuity,0.2096439865660239
+ISRUC-III,median within-participant Spearman (n=10),delta_intensity ~ n3_continuity,0.2584823467295608
+ISRUC-III,pooled Spearman,sw_morphology ~ spectral_dominance,0.649511257677252
+ISRUC-III,median within-participant Spearman (n=10),sw_morphology ~ spectral_dominance,0.7041476062805949
+ISRUC-III,pooled Spearman,sw_morphology ~ n3_continuity,0.2642733597210816
+ISRUC-III,median within-participant Spearman (n=10),sw_morphology ~ n3_continuity,0.32170099825111664
+ISRUC-III,pooled Spearman,spectral_dominance ~ n3_continuity,0.3632487709467843
+ISRUC-III,median within-participant Spearman (n=10),spectral_dominance ~ n3_continuity,0.37205339025971707
